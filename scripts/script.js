@@ -1,7 +1,7 @@
 (function initTheme() {
-  const theme = localStorage.getItem('theme') || 'light';
+  const theme = localStorage.getItem('theme') || 'auto';
   setTheme(theme);
-})();;
+})();
 
 document.addEventListener('DOMContentLoaded', () => {
   const currentTheme = [...document.documentElement.classList]
